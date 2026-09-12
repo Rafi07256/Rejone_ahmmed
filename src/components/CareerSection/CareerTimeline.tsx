@@ -4,31 +4,31 @@ import { Briefcase, Award, Layers, Users, Globe } from "lucide-react";
 export const CareerTimeline = () => {
   const careerEvents = [
     {
-      year: "2024 – Present",
+      year: "2026 – Present",
       title: "Junior Full-Stack Web Developer",
       subtitle: "TechNova Global Solutions",
       description:
-        "Leading a 200+ engineering team across 5 continents, overseeing full product lifecycle from ideation to global deployment. Introduced AI-driven development pipelines, reducing time-to-market by 38%. Established enterprise-wide accessibility and sustainability design standards.",
+        "Developed and deployed responsive full-stack web applications, ensuring seamless frontend UI and stable backend API integration.",
       icon: <Globe className="h-4 w-4 mr-2 text-primary" />,
     },
     {
-      year: "2020 – 2024",
-      title: "Senior Principal Engineer & Design Strategist",
+      year: "2024 – 2026",
+      title: "Junior Web Developer",
       subtitle: "Innova Digital Labs",
       description:
-        "Architected scalable microservices for financial and healthcare industries, serving 20M+ active users. Directed the adoption of a unified design system across 12 product lines, increasing brand consistency and dev speed by 50%. Mentored 40+ senior engineers into leadership positions.",
+        "Built and maintained responsive web applications, developing dynamic frontend layouts and basic backend API routes. Assisted in database design and user authentication implementations using standard web frameworks. Worked closely with design teams to translate UI/UX wireframes into functional web pages.",
       icon: <Layers className="h-4 w-4 mr-2 text-primary" />,
     },
     {
-      year: "2016 – 2020",
-      title: "Lead Full-Stack Developer",
+      year: "2022 – 2024",
+      title: "Frontend Developer",
       subtitle: "Skyline Interactive",
       description:
-        "Spearheaded the creation of immersive web applications using React, GraphQL, and Node.js for high-profile clients. Reduced application load times by 70% through advanced performance optimization. Introduced component-driven workflows that became the company's standard practice.",
+        "Developed interactive and responsive web interfaces using modern JavaScript frameworks, HTML5, and CSS3/Tailwind. Optimized web performance and assets, reducing average page load times across client applications. Collaborated closely with backend developers to integrate RESTful APIs and ensure seamless UI/UX execution.",
       icon: <Briefcase className="h-4 w-4 mr-2 text-primary" />,
     },
     {
-      year: "2012 – 2016",
+      year: "2020 – 2022",
       title: "Senior UI/UX Designer",
       subtitle: "PixelForge Studios",
       description:
@@ -36,8 +36,8 @@ export const CareerTimeline = () => {
       icon: <Award className="h-4 w-4 mr-2 text-primary" />,
     },
     {
-      year: "2008 – 2012",
-      title: "Frontend Developer & Interaction Designer",
+      year: "2018 – 2020",
+      title: " Junior Frontend Developer & Interaction Designer",
       subtitle: "CreativeSpark Agency",
       description:
         "Built responsive and interactive marketing websites during the rise of mobile-first design. Created high-conversion landing pages for major e-commerce campaigns. Developed custom animations that improved user engagement metrics by over 45%.",
