@@ -26,9 +26,9 @@ export const Footer = () => {
 
   const socialLinks = [
     { icon: Twitter, href: "#", label: "Twitter" },
-    { icon: Github, href: "#", label: "GitHub" },
-    { icon: Linkedin, href: "#", label: "LinkedIn" },
-    { icon: Mail, href: "mailto:hello@scarlettrose.dev", label: "Email" },
+    { icon: Github, href: "https://github.com/Rafi07256", label: "GitHub" },
+    { icon: Linkedin, href: "https://bd.linkedin.com/in/rejoneahmmed", label: "LinkedIn" },
+    { icon: Mail, href: "mailto:rejoneahmmedrafi@gmail.com", label: "Email" },
   ];
 
   return (
