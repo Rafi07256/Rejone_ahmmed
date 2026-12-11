@@ -22,6 +22,7 @@ export default function ProfessionalProfile() {
     { name: "Database (MySQL / Firebase / PostgreSQL)", level: 85, icon: Database, color: "text-amber-400" },
     { name: "Hosting & Deploy (cPanel / Vercel / netlify)", level: 88, icon: Cloud, color: "text-purple-400" },
   ];
+  
 
   const softSkills = [
     { name: "Fast Learner", icon: Brain, color: "text-amber-400 border-amber-500/30 bg-amber-500/10" },
