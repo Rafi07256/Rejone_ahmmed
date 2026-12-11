@@ -1,69 +1,54 @@
-# React + TypeScript + Vite
+<div align="center">
+  <h1>🚀 Rejone Ahmmed — Personal Portfolio</h1>
+  <p>
+    A modern, responsive, and fast personal portfolio website built with <strong>React</strong>, <strong>TypeScript</strong>, and <strong>Vite</strong>.
+  </p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+  <!-- Live Website Button -->
+  <a href="https://rejoneahmmed.cv/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Visit_Live_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" height="40"/>
+  </a>
 
-Currently, two official plugins are available:
+  <br /><br />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+  <!-- Tech Stack Badges -->
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" />
+</div>
 
-## Expanding the ESLint configuration
+<br />
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ About The Portfolio
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+This repository contains the source code for my personal portfolio website (**[rejoneahmmed.cv](https://rejoneahmmed.cv/)**). It is designed to showcase my skills, projects, experience, and ways to connect with me in a clean and interactive interface.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🔥 Key Features
+- ⚡ **Blazing Fast Performance** powered by Vite.
+- 📱 **Fully Responsive Design** for mobile, tablet, and desktop devices.
+- 🎨 **Modern & Clean UI/UX** focused on readability and smooth navigation.
+- 🛠️ **Type-Safe Codebase** written in TypeScript.
+- 📂 **Project Showcase** highlighting featured works and technologies used.
+- 📬 **Contact Section** for quick inquiries and collaboration.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🛠️ Tech Stack
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **Frontend:** React, TypeScript
+- **Build Tool:** Vite
+- **Linting:** ESLint
+- *(আপনি যদি Tailwind CSS, Framer Motion বা অন্য কোনো লাইব্রেরি ব্যবহার করে থাকেন, তবে সেগুলো এখানে যোগ করতে পারেন)*
+
+---
+
+## 🚀 Getting Started Locally
+
+If you want to run this project locally on your machine, follow these steps:
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
