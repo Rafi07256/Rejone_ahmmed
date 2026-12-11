@@ -9,7 +9,8 @@ import {
   Lightbulb,
   ScanSearch, 
   MessageSquare, 
-  Clock, 
+  Clock,
+  Rocket, 
   RefreshCw
 } from "lucide-react";
 
