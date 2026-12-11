@@ -6,19 +6,19 @@ const TestimonialsSection = () => {
       name: "Tariqul Islam",
       role: "Store Owner, Local Retail Brand",
       content: "Delivered a clean, fast, and mobile-friendly website right on schedule. Every layout detail and user flow was handled carefully, making updates and management super easy for us.",
-      image: "https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150"
+      image: "https://ui-avatars.com/api/?name=Tariqul+Islam&background=6366f1&color=fff&bold=true"
     },
     {
       name: "Nabila Rahman",
       role: "Project Coordinator, Digital Service Team",
       content: "Great attention to design and responsiveness. The web interface looks modern across both mobile and desktop screens and loads smoothly without unnecessary bloat.",
-      image: "https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg?auto=compress&cs=tinysrgb&w=150"
+      image: "https://ui-avatars.com/api/?name=Nabila+Rahman&background=8b5cf6&color=fff&bold=true"
     },
     {
       name: "Mahfuzur Rahman",
       role: "Independent Client",
       content: "Reliable problem-solving and clear communication throughout the build. Form handling, database integration, and hosting setup worked smoothly from day one.",
-      image: "https://images.pexels.com/photos/2743754/pexels-photo-2743754.jpeg?auto=compress&cs=tinysrgb&w=150"
+      image: "https://ui-avatars.com/api/?name=Mahfuzur+Rahman&background=0ea5e9&color=fff&bold=true"
     }
   ];
 
