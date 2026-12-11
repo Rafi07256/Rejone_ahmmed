@@ -6,33 +6,33 @@ import { MagicCard } from "../lightswind/magic-card";
 export const EducationSection = () => {
   const education = [
     {
-      degree: "M.Sc. in Computer Science",
-      school: "University of Chennai",
-      year: "2016 – 2018",
-      badge: "IEEE Published Author",
+      degree: "Higher Secondary Certificate (HSC)",
+      school: "Govt. Degree College, Sreepur",
+      year: "2021 – 2023",
+      badge: "Higher Secondary • Science",
       badgeIcon: Award,
       badgeColor: "text-emerald-400 bg-emerald-500/10 border-emerald-500/30",
       icon: GraduationCap,
       details: [
-        "Specialized in Software Architecture, Distributed Systems, and AI Applications",
-        "Thesis on Machine Learning for Predictive Analytics & Neural Optimization",
-        "Led enterprise research project on Cloud-Based ERP microservices",
-        "Published 2 peer-reviewed research papers in IEEE international conferences"
+        "Completed higher secondary education with a focus on core science subjects",
+        "Built strong analytical, logical, and structured problem-solving skills",
+        "Developed a disciplined study routine and foundational technical mindset",
+        "Prepared the academic base for higher studies and practical web development work"
       ]
     },
     {
-      degree: "B.Sc. in Information Technology",
-      school: "Anna University",
-      year: "2013 – 2016",
-      badge: "Top 5% Honors",
+      degree: "B.Sc. (Honours) in Botany",
+      school: "National University, Bangladesh",
+      year: "2025 – ",
+      badge: "B.Sc. Running",
       badgeIcon: Sparkles,
       badgeColor: "text-primary bg-primary/10 border-primary/30",
       icon: BookOpen,
       details: [
-        "Gained rigorous foundation in Systems Programming, Networking & DB Management",
-        "Ranked in top 5% across Software Engineering & Algorithms coursework",
-        "Architected campus-wide digital library management system",
-        "Organized and chaired annual technical symposium for 3 consecutive years"
+        "Currently pursuing undergraduate Honours studies in Botany",
+        "Developing observation, research, and structured analytical habits through coursework",
+        "Balancing academic study with hands-on practice as a Junior Web Developer",
+        "Building responsive websites and practical web solutions alongside degree progress"
       ]
     }
   ];
