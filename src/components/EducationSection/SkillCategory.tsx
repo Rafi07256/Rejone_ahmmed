@@ -5,17 +5,12 @@ import {
   Code2,
   Database,
   Cloud,
-  Crown,
   Brain,
-  Workflow,
-  HeartHandshake,
   Lightbulb,
   ScanSearch, 
   MessageSquare, 
   Clock, 
   RefreshCw
-  Users,
-  Rocket,
 } from "lucide-react";
 
 export default function ProfessionalProfile() {
