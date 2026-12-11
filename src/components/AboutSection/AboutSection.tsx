@@ -3,9 +3,9 @@ import { Code2, Globe2, Layout, Users } from "lucide-react";
 
 const stats = [
   { icon: <Layout className="w-6 h-6" />, label: "Years Experience", value: "2+" },
-  { icon: <Code2 className="w-6 h-6" />, label: "Projects Completed", value: "15+" },
-  { icon: <Users className="w-6 h-6" />, label: "Happy Clients", value: "18+" },
-  { icon: <Globe2 className="w-6 h-6" />, label: "Global Brands", value: "12+" },
+  { icon: <Code2 className="w-6 h-6" />, label: "Projects Completed", value: "18+" },
+  { icon: <Users className="w-6 h-6" />, label: "Happy Clients", value: "15+" },
+  { icon: <Globe2 className="w-6 h-6" />, label: "Global Brands", value: "5+" },
 ];
 
 export const AboutSection = () => {
