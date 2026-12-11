@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rejoneahmmed.vercel.app/sitemap.xml
+Sitemap: https://rejoneahmmed.cv/sitemap.xml
