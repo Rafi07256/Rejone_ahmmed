@@ -43,13 +43,13 @@ export const ContactSection = () => {
                 <div className="w-12 h-12 rounded-full glass-panel flex items-center justify-center group-hover:scale-110 transition-transform">
                   <Phone className="w-5 h-5" />
                 </div>
-                <span className="font-medium">+1 (234) 567-8900</span>
+                <span className="font-medium">+8801937-439085</span>
               </div>
               <div className="flex items-center gap-4 text-muted-foreground hover:text-primary transition-colors cursor-pointer group">
                 <div className="w-12 h-12 rounded-full glass-panel flex items-center justify-center group-hover:scale-110 transition-transform">
                   <MapPin className="w-5 h-5" />
                 </div>
-                <span className="font-medium">San Francisco, CA</span>
+                <span className="font-medium">Sreepur, Magura, Bangladesh</span>
               </div>
             </div>
           </div>
