@@ -10,26 +10,30 @@ import {
   Workflow,
   HeartHandshake,
   Lightbulb,
+  ScanSearch, 
+  MessageSquare, 
+  Clock, 
+  RefreshCw
   Users,
   Rocket,
 } from "lucide-react";
 
 export default function ProfessionalProfile() {
   const technicalSkills = [
-    { name: "React.js / Next.js", level: 95, icon: Atom, color: "text-cyan-400" },
-    { name: "Node.js / Express", level: 90, icon: Server, color: "text-emerald-400" },
-    { name: "TypeScript & JavaScript", level: 92, icon: Code2, color: "text-blue-400" },
-    { name: "Database (MongoDB / PostgreSQL)", level: 88, icon: Database, color: "text-amber-400" },
-    { name: "Cloud (AWS / Azure)", level: 85, icon: Cloud, color: "text-purple-400" },
+    { name: "HTML5 / CSS3 & Tailwind CSS", level: 90, icon: Atom, color: "text-cyan-400" },
+    { name: "PHP & Laravel", level: 85, icon: Server, color: "text-emerald-400" },
+    { name: "JavaScript & React", level: 80, icon: Code2, color: "text-blue-400" },
+    { name: "Database (MySQL / Firebase / PostgreSQL)", level: 85, icon: Database, color: "text-amber-400" },
+    { name: "Hosting & Deploy (cPanel / Vercel / netlify)", level: 88, icon: Cloud, color: "text-purple-400" },
   ];
 
   const softSkills = [
-    { name: "Leadership", icon: Crown, color: "text-amber-400 border-amber-500/30 bg-amber-500/10" },
-    { name: "Problem Solving", icon: Brain, color: "text-purple-400 border-purple-500/30 bg-purple-500/10" },
-    { name: "Agile Methodologies", icon: Workflow, color: "text-sky-400 border-sky-500/30 bg-sky-500/10" },
-    { name: "Mentorship", icon: HeartHandshake, color: "text-rose-400 border-rose-500/30 bg-rose-500/10" },
-    { name: "Strategic Thinking", icon: Lightbulb, color: "text-yellow-400 border-yellow-500/30 bg-yellow-500/10" },
-    { name: "Cross-Team Collaboration", icon: Users, color: "text-emerald-400 border-emerald-500/30 bg-emerald-500/10" },
+    { name: "Fast Learner", icon: Brain, color: "text-amber-400 border-amber-500/30 bg-amber-500/10" },
+    { name: "Problem Solving", icon: Lightbulb, color: "text-purple-400 border-purple-500/30 bg-purple-500/10" },
+    { name: "Attention to Detail", icon: ScanSearch, color: "text-sky-400 border-sky-500/30 bg-sky-500/10" },
+    { name: "Client Communication", icon: MessageSquare, color: "text-rose-400 border-rose-500/30 bg-rose-500/10" },
+    { name: "Time Management", icon: Clock, color: "text-yellow-400 border-yellow-500/30 bg-yellow-500/10" },
+    { name: "Adaptability", icon: RefreshCw, color: "text-emerald-400 border-emerald-500/30 bg-emerald-500/10" },
   ];
 
   return (

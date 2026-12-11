@@ -3,21 +3,21 @@ import { motion } from "framer-motion";
 const TestimonialsSection = () => {
   const testimonials = [
     {
-      name: "Sarah Jenkins",
-      role: "CTO at InnovateX",
-      content: "Scarlett transformed our completely outdated e-commerce system into an incredibly fast, highly scalable architecture. Our conversion rate increased by 40% after the launch.",
+      name: "Tariqul Islam",
+      role: "Store Owner, Local Retail Brand",
+      content: "Delivered a clean, fast, and mobile-friendly website right on schedule. Every layout detail and user flow was handled carefully, making updates and management super easy for us.",
       image: "https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150"
     },
     {
-      name: "David Chen",
-      role: "Founder, Peak Analytics",
-      content: "One of the best engineering minds I've worked with. The dashboard interface was not only flawlessly built, but also incredibly intuitive for non-technical users.",
+      name: "Nabila Rahman",
+      role: "Project Coordinator, Digital Service Team",
+      content: "Great attention to design and responsiveness. The web interface looks modern across both mobile and desktop screens and loads smoothly without unnecessary bloat.",
       image: "https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg?auto=compress&cs=tinysrgb&w=150"
     },
     {
-      name: "Maria Rodriguez",
-      role: "Product Lead, Fintech Nexus",
-      content: "Delivered complex fintech integrations reliably and on time. Her attention to detail regarding both security protocols and UX is unparalleled.",
+      name: "Mahfuzur Rahman",
+      role: "Independent Client",
+      content: "Reliable problem-solving and clear communication throughout the build. Form handling, database integration, and hosting setup worked smoothly from day one.",
       image: "https://images.pexels.com/photos/2743754/pexels-photo-2743754.jpeg?auto=compress&cs=tinysrgb&w=150"
     }
   ];
